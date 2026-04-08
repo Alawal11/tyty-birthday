@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Favorite Person</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+
+    <section id="hero" class="active">
+        <div class="content">
+            <h1 class="glow">HAPPY BIRTHDAY</h1>
+            <h2>My admirable pal ❤️</h2>
+            <p>A dark jovialistic journey just for you</p>
+            <button onclick="nextSection('memories')">BEGIN THE JOURNEY</button>
+        </div>
+    </section>
+
+    <section id="memories">
+        <div class="content">
+            <h2 class="glow">Eternal Moments</h2>
+            <div class="gallery">
+                <div class="photo-frame"><img src="ME3.png" alt="Memory 1"></div>
+                <div class="photo-frame"><img src="tyty.png" alt="Memory 2"></div>
+                <div class="photo-frame"><img src="tyty.jpeg" alt="Memory 3"></div>
+                <div class="photo-frame"><video src="tyt1.mp4" height="130px" width="150" controls></video></div>
+                <div class="photo-frame"><img src="https://via.placeholder.com/150" alt="Memory 5"></div>
+                <div class="photo-frame"><img src="https://via.placeholder.com/150" alt="Memory 6"></div>
+            </div>
+            <button onclick="nextSection('game')">PLAY A GAME</button>
+        </div>
+    </section>
+
+    <section id="game">
+        <div class="content">
+            <h2 class="glow">Love Match</h2>
+            <p>Tap cards and match all pairs to unlock your message.</p>
+            <div class="memory-game" id="memory-game">
+                </div>
+            <div id="game-status">Matches: 0 / 4</div>
+            <button id="msg-btn" class="hidden" onclick="nextSection('message')">READ MY HEART</button>
+        </div>
+    </section>
+
+    <section id="message">
+        <div class="content">
+            <div class="message-box">
+                <p>To the one who holds my heart... Today is not just your birthday, it's a celebration of the most incredible person I've ever known. In this dark world, you are my only light. world cant express how much you mean to me </p>
+            </div>
+            <h1 class="glow">I Love You</h1>
+            <p>Forever & Always</p>
+            
+            <div class="countdown">
+                <div class="time-unit"><span id="days">000</span><small>Days</small></div>
+                <div class="time-unit"><span id="hours">00</span><small>Hrs</small></div>
+                <div class="time-unit"><span id="mins">00</span><small>Mins</small></div>
+                <div class="time-unit"><span id="secs">00</span><small>Secs</small></div>
+            </div>
+            <p>UNTIL YOUR NEXT BIG DAY</p>
+            <button onclick="location.reload()">RESTART ❤️</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
